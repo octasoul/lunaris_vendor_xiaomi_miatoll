@@ -8244,6 +8244,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libcamera_dirty.so",
             ],
             shared_libs: [
+                "libcamera_dirty_shim",
                 "liblog",
                 "libm",
                 "libc",
